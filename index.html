@@ -1195,7 +1195,7 @@
         }
 
         /* ==========================================================================
-           11. GALERÍA DE VEHÍCULOS (4 VIDEOS MP4 EN BOOMERANG ULTRA RÁPIDOS)
+           11. GALERÍA DE VEHÍCULOS (4 VIDEOS MP4 EN LOOP CONTINUO ULTRA RÁPIDO)
            ========================================================================== */
         .fleet-gallery-grid {
             display: grid;
@@ -1742,6 +1742,7 @@
             border: 2px solid transparent;
             opacity: 0.45;
             cursor: pointer;
+            background: #00081F;
             transition: all 0.22s var(--ease-cine);
         }
 
@@ -1751,7 +1752,14 @@
             transform: translateY(-3px) scale(1.06);
         }
 
-        .cine-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .cine-thumb img,
+        .cine-thumb video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            pointer-events: none;
+        }
     </style>
 </head>
 <body>
@@ -2044,7 +2052,7 @@
             </div>
         </div>
 
-        <!-- 4. GALERÍA DE VEHÍCULOS (4 VIDEOS MP4 EN BOOMERANG ULTRA RÁPIDO) -->
+        <!-- 4. GALERÍA DE VEHÍCULOS (4 VIDEOS MP4 EN LOOP CONTINUO DE INICIO A FIN) -->
         <section id="vehiculos" class="lazy-section" style="display:flex; flex-direction:column; gap:14px;">
             <div class="section-head-f1 reveal-fx">
                 <div>
@@ -2060,16 +2068,17 @@
                         <span class="fleet-badge-float">Gloss Mirror</span>
                         <span class="fleet-boom-dot">⟲ HD</span>
                         <video
-                            class="fleet-video boomerang-video"
+                            class="fleet-video"
+                            autoplay
+                            loop
                             muted
                             playsinline
                             webkit-playsinline
-                            preload="metadata"
-                            poster="./20250527_Porsche-Canada_Porsche-Experience-Centre-Toronto_Media-Day_Lenssen-Photo_69374.webp"
+                            preload="auto"
                             data-file="tratamientoceramico.mp4"
                         >
-                            <source src="./tratamientoceramico.mp4" type="video/mp4">
-                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/tratamientoceramico.mp4" type="video/mp4">
+                            <source src="./tratamientoceramico.mp4#t=0.001" type="video/mp4">
+                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/tratamientoceramico.mp4#t=0.001" type="video/mp4">
                         </video>
                     </div>
                     <div class="fleet-meta">
@@ -2083,16 +2092,17 @@
                         <span class="fleet-badge-float">Rear Trim</span>
                         <span class="fleet-boom-dot">⟲ HD</span>
                         <video
-                            class="fleet-video boomerang-video"
+                            class="fleet-video"
+                            autoplay
+                            loop
                             muted
                             playsinline
                             webkit-playsinline
-                            preload="metadata"
-                            poster="./black-sport-car-back-vire-motor-gas-pipes-blank-space-registration-number.webp"
+                            preload="auto"
                             data-file="cromos.mp4"
                         >
-                            <source src="./cromos.mp4" type="video/mp4">
-                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/cromos.mp4" type="video/mp4">
+                            <source src="./cromos.mp4#t=0.001" type="video/mp4">
+                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/cromos.mp4#t=0.001" type="video/mp4">
                         </video>
                     </div>
                     <div class="fleet-meta">
@@ -2106,16 +2116,17 @@
                         <span class="fleet-badge-float">Front Aero</span>
                         <span class="fleet-boom-dot">⟲ HD</span>
                         <video
-                            class="fleet-video boomerang-video"
+                            class="fleet-video"
+                            autoplay
+                            loop
                             muted
                             playsinline
                             webkit-playsinline
-                            preload="metadata"
-                            poster="./front-view-black-sedan-sport-car-bridge.webp"
+                            preload="auto"
                             data-file="ceramicointegral.mp4"
                         >
-                            <source src="./ceramicointegral.mp4" type="video/mp4">
-                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/ceramicointegral.mp4" type="video/mp4">
+                            <source src="./ceramicointegral.mp4#t=0.001" type="video/mp4">
+                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/ceramicointegral.mp4#t=0.001" type="video/mp4">
                         </video>
                     </div>
                     <div class="fleet-meta">
@@ -2129,16 +2140,17 @@
                         <span class="fleet-badge-float">Metallic Wax</span>
                         <span class="fleet-boom-dot">⟲ HD</span>
                         <video
-                            class="fleet-video boomerang-video"
+                            class="fleet-video"
+                            autoplay
+                            loop
                             muted
                             playsinline
                             webkit-playsinline
-                            preload="metadata"
-                            poster="./metallic-color-mini-coupe-driving-accross-forest.webp"
+                            preload="auto"
                             data-file="cerasyproteccion.mp4"
                         >
-                            <source src="./cerasyproteccion.mp4" type="video/mp4">
-                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/cerasyproteccion.mp4" type="video/mp4">
+                            <source src="./cerasyproteccion.mp4#t=0.001" type="video/mp4">
+                            <source src="https://raw.githubusercontent.com/linkuniversal/sharknorth/main/cerasyproteccion.mp4#t=0.001" type="video/mp4">
                         </video>
                     </div>
                     <div class="fleet-meta">
@@ -2200,7 +2212,7 @@
     </div>
 
     <!-- ==========================================================================
-         LIGHTBOX CINEMATOGRÁFICO FULL-VIEWPORT (VIDEOS MP4 EN BOOMERANG)
+         LIGHTBOX CINEMATOGRÁFICO FULL-VIEWPORT (VIDEOS MP4 DE INICIO A FIN)
          ========================================================================== -->
     <div class="cine-lightbox-backdrop" id="lightboxModal" onclick="closeLightbox(event)" role="dialog" aria-modal="true">
         <div class="cine-lb-top" onclick="event.stopPropagation()">
@@ -2210,7 +2222,7 @@
 
         <div class="cine-lb-stage" id="lbSwipeArea" onclick="event.stopPropagation()">
             <button type="button" class="cine-nav-btn cine-prev" onclick="navLightbox(-1)" aria-label="Anterior">‹</button>
-            <video id="lbVideo" class="cine-lb-img" autoplay muted playsinline webkit-playsinline controls></video>
+            <video id="lbVideo" class="cine-lb-img" autoplay loop muted playsinline webkit-playsinline controls></video>
             <button type="button" class="cine-nav-btn cine-next" onclick="navLightbox(1)" aria-label="Siguiente">›</button>
         </div>
 
@@ -2221,7 +2233,7 @@
     </div>
 
     <!-- ==========================================================================
-         MOTORES: WASM + WEBGL WAVE SHADER + RESORTE + BOOMERANG + WORKER
+         MOTORES: WASM + WEBGL WAVE SHADER + RESORTE + VIDEO NATIVO + WORKER
          ========================================================================== -->
     <script>
         const WPP_NUMBER = "5491151547411";
@@ -2660,141 +2672,23 @@
         }
 
         // =========================================================
-        // 7. MOTOR DE VIDEO ULTRA RÁPIDO + BOOMERANG ADAPTATIVO (0 LAGS)
-        // =========================================================
-        const BoomerangEngine = (() => {
-            const stateMap = new WeakMap();
-
-            function attach(video) {
-                if (stateMap.has(video)) return;
-                const st = { dir: 1, raf: 0, active: false, lastSeekAt: 0, slowCount: 0, nativeReverseOk: null, bounceLock: false };
-                stateMap.set(video, st);
-
-                video.defaultMuted = true;
-                video.muted = true;
-
-                function pulseSmoothReset() {
-                    video.style.opacity = '0.78';
-                    video.currentTime = 0;
-                    video.playbackRate = 1;
-                    st.dir = 1;
-                    video.play().catch(() => {});
-                    setTimeout(() => { video.style.opacity = '1'; st.bounceLock = false; }, 160);
-                }
-
-                function stepReverse() {
-                    if (!st.active || st.dir !== -1) return;
-                    const now = performance.now();
-
-                    if (video.currentTime <= 0.08) {
-                        video.playbackRate = 1;
-                        st.dir = 1;
-                        st.bounceLock = false;
-                        video.play().catch(() => {});
-                        return;
-                    }
-
-                    if (st.nativeReverseOk === true) {
-                        st.raf = requestAnimationFrame(stepReverse);
-                        return;
-                    }
-
-                    if (!video.seeking && now - st.lastSeekAt >= 42) {
-                        const dt = Math.min(0.08, (now - (st.lastSeekAt || now - 42)) / 1000);
-                        const stepStart = performance.now();
-                        st.lastSeekAt = now;
-                        try {
-                            video.currentTime = Math.max(0, video.currentTime - Math.max(0.045, dt));
-                        } catch (_) {}
-                        video.addEventListener('seeked', () => {
-                            const decodeMs = performance.now() - stepStart;
-                            if (decodeMs > 85) st.slowCount++;
-                            else st.slowCount = Math.max(0, st.slowCount - 1);
-                            if (st.slowCount >= 3) {
-                                st.dir = 1;
-                                pulseSmoothReset();
-                            }
-                        }, { once: true });
-                    }
-                    st.raf = requestAnimationFrame(stepReverse);
-                }
-
-                video.addEventListener('timeupdate', () => {
-                    if (!st.active || st.bounceLock || !video.duration || video.duration < 0.4) return;
-                    if (st.dir === 1 && video.currentTime >= video.duration - 0.09) {
-                        st.bounceLock = true;
-                        st.dir = -1;
-                        st.slowCount = 0;
-                        st.lastSeekAt = 0;
-
-                        if (st.nativeReverseOk !== false) {
-                            try {
-                                const before = video.currentTime;
-                                video.playbackRate = -1;
-                                video.play().catch(() => {});
-                                setTimeout(() => {
-                                    if (st.dir === -1 && Math.abs(video.currentTime - before) > 0.05) {
-                                        st.nativeReverseOk = true;
-                                    } else {
-                                        st.nativeReverseOk = false;
-                                        try { video.pause(); video.playbackRate = 1; } catch (_) {}
-                                        stepReverse();
-                                    }
-                                }, 180);
-                                return;
-                            } catch (_) {
-                                st.nativeReverseOk = false;
-                            }
-                        }
-                        try { video.pause(); video.playbackRate = 1; } catch (_) {}
-                        stepReverse();
-                    }
-                });
-            }
-
-            function play(video) {
-                attach(video);
-                const st = stateMap.get(video);
-                st.active = true;
-                if (st.dir === 1) {
-                    video.playbackRate = 1;
-                    video.play().catch(() => {});
-                }
-            }
-
-            function pause(video) {
-                const st = stateMap.get(video);
-                if (!st) return;
-                st.active = false;
-                cancelAnimationFrame(st.raf);
-                try { video.pause(); } catch (_) {}
-            }
-
-            return { attach, play, pause };
-        })();
-
-        // =========================================================
-        // 8. LIGHTBOX CINEMATOGRÁFICO PARA LOS 4 VIDEOS MP4
+        // 7. LIGHTBOX CINEMATOGRÁFICO PARA LOS 4 VIDEOS MP4 (INICIO A FIN)
         // =========================================================
         const FLEET_VIDEOS = [
             {
                 file: 'tratamientoceramico.mp4',
-                poster: '20250527_Porsche-Canada_Porsche-Experience-Centre-Toronto_Media-Day_Lenssen-Photo_69374.webp',
                 caption: 'Tratamiento Cerámico · Terminación Espejo y Protección UV'
             },
             {
                 file: 'cromos.mp4',
-                poster: 'black-sport-car-back-vire-motor-gas-pipes-blank-space-registration-number.webp',
                 caption: 'Pulido & Cromos · Detallado de Precisión y Brillo Intenso'
             },
             {
                 file: 'ceramicointegral.mp4',
-                poster: 'front-view-black-sedan-sport-car-bridge.webp',
                 caption: 'Sellado Integral · Cerámico Completo de Carrocería'
             },
             {
                 file: 'cerasyproteccion.mp4',
-                poster: 'metallic-color-mini-coupe-driving-accross-forest.webp',
                 caption: 'Ceras & Protección · Repelencia Hidrofóbica Extrema'
             }
         ];
@@ -2809,7 +2703,10 @@
             const row = document.getElementById('cineThumbsRow');
             row.innerHTML = FLEET_VIDEOS.map((p, i) => `
                 <button type="button" class="cine-thumb ${i === lbIdx ? 'active' : ''}" onclick="jumpLightbox(${i})" aria-label="Ver video ${i + 1}">
-                    <img src="${getMediaUrl(p.poster)}" alt="Miniatura ${i + 1}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='${getMediaUrl(p.poster, true)}';}">
+                    <video muted playsinline webkit-playsinline preload="metadata">
+                        <source src="${getMediaUrl(p.file)}#t=0.5" type="video/mp4">
+                        <source src="${getMediaUrl(p.file, true)}#t=0.5" type="video/mp4">
+                    </video>
                 </button>
             `).join('');
         }
@@ -2817,18 +2714,21 @@
         function renderLightbox(animClass = 'anim-open') {
             const item = FLEET_VIDEOS[lbIdx];
             const vid = document.getElementById('lbVideo');
-            BoomerangEngine.pause(vid);
+            try { vid.pause(); } catch (_) {}
 
             vid.className = 'cine-lb-img';
             void vid.offsetWidth;
-            vid.poster = getMediaUrl(item.poster);
+            vid.defaultMuted = true;
+            vid.muted = true;
+            vid.loop = true;
             vid.innerHTML = `
-                <source src="${getMediaUrl(item.file)}" type="video/mp4">
-                <source src="${getMediaUrl(item.file, true)}" type="video/mp4">
+                <source src="${getMediaUrl(item.file)}#t=0.001" type="video/mp4">
+                <source src="${getMediaUrl(item.file, true)}#t=0.001" type="video/mp4">
             `;
             vid.load();
             vid.classList.add(animClass);
-            BoomerangEngine.play(vid);
+            const p = vid.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
 
             document.getElementById('lbCounter').textContent = `UNIDAD 0${lbIdx + 1} / 0${FLEET_VIDEOS.length}`;
             document.getElementById('lbCaption').textContent = item.caption;
@@ -2846,7 +2746,8 @@
         function closeLightbox(e) {
             if (e && e.target !== document.getElementById('lightboxModal')) return;
             playMechClick(480);
-            BoomerangEngine.pause(document.getElementById('lbVideo'));
+            const vid = document.getElementById('lbVideo');
+            try { vid.pause(); } catch (_) {}
             document.getElementById('lightboxModal').classList.remove('active');
         }
 
@@ -2883,14 +2784,21 @@
         });
 
         // =========================================================
-        // 9. BLINDAJE DE VIDEOS (HERO + GALERÍA) & SCROLL REVEAL
+        // 8. BLINDAJE DE VIDEOS (HERO + GALERÍA EN LOOP NATIVO) & SCROLL REVEAL
         // =========================================================
+        function safePlayVideo(v) {
+            if (!v) return;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.loop = true;
+            const p = v.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+        }
+
         function initVideoAndReveals() {
             const vid = document.getElementById('heroBgVideo');
             if (vid) {
-                vid.defaultMuted = true;
-                vid.muted = true;
-                const tryPlay = () => vid.play().catch(() => {});
+                const tryPlay = () => safePlayVideo(vid);
                 vid.addEventListener('loadeddata', tryPlay);
                 vid.addEventListener('canplay', tryPlay);
 
@@ -2907,24 +2815,42 @@
                 }
             }
 
-            const fleetVideos = document.querySelectorAll('.boomerang-video');
-            fleetVideos.forEach(v => BoomerangEngine.attach(v));
+            const fleetVideos = document.querySelectorAll('.fleet-video');
+            fleetVideos.forEach(v => {
+                v.defaultMuted = true;
+                v.muted = true;
+                v.loop = true;
+                v.addEventListener('loadeddata', () => safePlayVideo(v), { once: true });
+                v.addEventListener('canplay', () => safePlayVideo(v), { once: true });
+            });
 
             if ('IntersectionObserver' in window) {
                 const fleetObs = new IntersectionObserver(entries => {
                     entries.forEach(en => {
                         if (en.isIntersecting) {
-                            if (en.target.preload === 'metadata') en.target.preload = 'auto';
-                            BoomerangEngine.play(en.target);
+                            safePlayVideo(en.target);
                         } else {
-                            BoomerangEngine.pause(en.target);
+                            try { en.target.pause(); } catch (_) {}
                         }
                     });
                 }, { rootMargin: '180px 0px', threshold: 0.05 });
                 fleetVideos.forEach(v => fleetObs.observe(v));
             } else {
-                fleetVideos.forEach(v => BoomerangEngine.play(v));
+                fleetVideos.forEach(v => safePlayVideo(v));
             }
+
+            // Desbloqueo automático al primer toque o scroll si el navegador restringe autoplay inicial
+            const unlockAllVideos = () => {
+                if (vid) safePlayVideo(vid);
+                fleetVideos.forEach(v => {
+                    const r = v.getBoundingClientRect();
+                    if (r.bottom >= -180 && r.top <= window.innerHeight + 180) {
+                        safePlayVideo(v);
+                    }
+                });
+            };
+            window.addEventListener('touchstart', unlockAllVideos, { once: true, passive: true });
+            window.addEventListener('pointerdown', unlockAllVideos, { once: true, passive: true });
 
             const reveals = document.querySelectorAll('.reveal-fx');
             if ('IntersectionObserver' in window) {
@@ -2943,18 +2869,6 @@
         }
 
         function initBackgroundSpeedInfra() {
-            setTimeout(() => {
-                try {
-                    const workerCode = `
-                        self.onmessage = (e) => {
-                            (e.data || []).forEach(u => fetch(u, { priority: 'low', cache: 'force-cache' }).catch(() => {}));
-                        };
-                    `;
-                    const w = new Worker(URL.createObjectURL(new Blob([workerCode], { type: 'application/javascript' })));
-                    w.postMessage(FLEET_VIDEOS.map(p => getMediaUrl(p.poster)));
-                } catch (_) {}
-            }, 900);
-
             if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
                 try {
                     const swCode = `
